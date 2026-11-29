@@ -51,3 +51,30 @@ Using Python and pandas, I explored the data, compared trail characteristics, an
 
 I then used Power BI to build an interactive dashboard to compare the 10 selected hikes and explore their approximate locations on a map.
 
+## Key Findings
+
+After narrowing down 3,313 hiking trails to 10 hikes across five national parks, I compared the trails by distance, elevation gain, difficulty, ratings, and reviews.
+
+A few things stood out to me:
+
+- **Difficulty isn't just about distance.** Looking at elevation gain alongside distance helped me better understand how challenging each hike might be.
+- **Ratings don't tell the whole story.** I found it useful to compare average ratings with the number of reviews, rather than relying on ratings alone.
+- **Having options matters.** Selecting one moderate and one hard hike from each park gave me some flexibility depending on how challenging I want each trip to be.
+
+My biggest takeaway was that there's no single "best" hike. It really depends on what you're looking for, which is why I wanted to create a dashboard that makes it easy to compare trails based on personal preferences.
+
+## Tools & Technologies
+
+- **Python:** Data exploration, cleaning, filtering, and analysis
+- **pandas:** Working with hiking trail data and comparing trail characteristics
+- **GeoPandas:** Working with geographic data and trail locations
+- **Matplotlib:** Creating data visualizations
+- **Power BI:** Building an interactive dashboard with charts, a map, and filters
+- **JupyterLab:** Writing, testing, and documenting Python code
+- **GitHub:** Sharing my analysis, code, and final results
+
+## Python Analysis
+
+For anyone interested in the technical side of this project, I've included my Jupyter notebook with the Python code used to explore the dataset, filter the trails, and work with geographic data.
+
+**[View My Python Analysis](National_Parks_Analytics_Fixed.ipynb)**
