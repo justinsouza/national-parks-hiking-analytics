@@ -29,4 +29,4 @@ You can select different parks, compare individual hikes, and hover over map mar
 
 ### [Explore My Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiN2UwY2YyNzEtM2IxMC00Yjg3LTkxNDQtNTcxYjA1YWU3ZGRhIiwidCI6Ijc0NmQzZTAxLTlkMGYtNDIxOC05ZjQ0LWFhMWY5MzZlZWI2YyJ9)
 
-*The map markers represent approximate trail locations from the AllTrails dataset, not verified trailheads or complete hiking routes.*
+Note: The map markers represent approximate trail locations from the AllTrails dataset, not verified trailheads or complete hiking routes.
