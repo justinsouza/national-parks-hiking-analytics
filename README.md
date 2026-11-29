@@ -36,3 +36,20 @@ You can select different parks, compare individual hikes, and hover over map mar
 ![National Parks Hiking Map](hiking_map.png)
 
 Note: The map markers represent approximate trail locations from the AllTrails dataset, not verified trailheads or complete hiking routes.
+
+## Methodology
+
+## How I Analyzed the Data
+
+I started with a dataset of 3,313 hiking trails and focused on five national parks: Yosemite, Yellowstone, Denali, Rocky Mountain, and Great Smoky Mountains.
+
+I wanted to find hikes that would be challenging but still realistic for me, so I narrowed down the options using a few personal preferences:
+
+- **Distance:** 10 miles or less
+- **Elevation gain:** Between 500 and 1,000 meters
+- **Difficulty:** 3 (Moderate) or 5 (Hard)
+
+Using Python and pandas, I explored the data, compared trail characteristics, and selected two hikes from each park: one moderate and one hard.
+
+I then used Power BI to build an interactive dashboard to compare the 10 selected hikes and explore their approximate locations on a map.
+
