@@ -37,8 +37,6 @@ You can select different parks, compare individual hikes, and hover over map mar
 
 Note: The map markers represent approximate trail locations from the AllTrails dataset, not verified trailheads or complete hiking routes.
 
-## Methodology
-
 ## How I Analyzed the Data
 
 I started with a dataset of 3,313 hiking trails and focused on five national parks: Yosemite, Yellowstone, Denali, Rocky Mountain, and Great Smoky Mountains.
