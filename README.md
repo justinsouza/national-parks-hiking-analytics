@@ -1,4 +1,4 @@
-## Why I Chose This Project
+## The Why Behind This Project
 
 Growing up in Santa Barbara, California, I've always felt lucky to call home a place surrounded by mountains, beaches, and beautiful hiking trails. Some of my favorite memories involve being outdoors, exploring new places, and taking in the views. I've always loved being out in nature, away from everything for a little while.
 
